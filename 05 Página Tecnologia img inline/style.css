@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+#img{
+    width: 100%;
+    display: block;
+    border-style: ridge;
+    border-color: black;
+    border-width: 5px;
+}
+.main{
+    background:#d1f1f3 ;
+    text-align: center;
+    line-height: 1.7;
+    height: 300px;
+}
+#t1{
+    padding: 40px 0 10px 0;
+}
+.inferior{
+    background-color: rgb(163, 241, 238);
+    padding: 30px;
+}
+.texto{
+    background-color: #ffffff;
+    width: 40%;
+    display: inline-block;
+    margin:0 40px 0 0;
+    vertical-align: top;
+    line-height: 1.5;
+}
+.img2{
+    width: 40%;
+    border-style: ridge;
+    border-color: black;
+    border-width: 5px;
+}
+
+#t2{
+  font-size: 22px;
+  margin: 0 0 10px 0;
+}
